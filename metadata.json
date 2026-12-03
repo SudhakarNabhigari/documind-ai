@@ -1,0 +1,6 @@
+{
+  "name": "DocuMind AI",
+  "description": "Multi-model Generative AI platform for intelligent document understanding, independent verification, hybrid RAG, and 2D knowledge network exploration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
